@@ -1,6 +1,7 @@
 # Changes
 
 ## Unreleased
+<!-- no-announce -->
 - The first version of SCHATTENMANN, an EQ band that follows the note [major]
 - It hears the pitch itself, or takes it from MIDI
 - HARMONIC: the fundamental or its 2nd to 6th harmonic
